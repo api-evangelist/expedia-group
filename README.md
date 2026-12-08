@@ -72,7 +72,7 @@ Expedia Group is an American travel technology company that owns and operates tr
 
 Everything profiled for Expedia Group is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/expedia-group/](https://apis.io/providers/expedia-group/)** — or go straight to one of the APIs or properties below.
 
-### APIs (15)
+### APIs (20)
 
 - [Expedia Group Bookings API](https://apis.io/apis/expedia-group/expedia-group-bookings-api/) — The primary itinerary method of the Booking API creates a reservation for the selected hotel, room, rate and occupancy.
 - [Expedia Group Content API](https://apis.io/apis/expedia-group/expedia-group-content-api/) — This section outlines the API calls available to you to access property content.
@@ -89,6 +89,11 @@ Everything profiled for Expedia Group is published on APIs.io rather than in thi
 - [Expedia Group Room Type Amenities API](https://apis.io/apis/expedia-group/expedia-group-room-type-amenities-api/) — Manage room type amenities
 - [Expedia Group Room Type API](https://apis.io/apis/expedia-group/expedia-group-room-type-api/) — Manage room types
 - [Expedia Group Shopping API](https://apis.io/apis/expedia-group/expedia-group-shopping-api/) — The EPS shopping APIs provide you with access to live rates & availability.
+- [Expedia Group Flight Details API](https://apis.io/apis/expedia-group/expedia-group-flight-details-api/) — The Flight Details API from Expedia Group, for flight details.
+- [Expedia Group Flight FareCalendar API](https://apis.io/apis/expedia-group/expedia-group-flight-farecalendar-api/) — The Flight FareCalendar API from Expedia Group, for flight farecalendar.
+- [Expedia Group Flight FlexSearch API](https://apis.io/apis/expedia-group/expedia-group-flight-flexsearch-api/) — The Flight FlexSearch API from Expedia Group, for flight flexsearch.
+- [Expedia Group Flight Links API](https://apis.io/apis/expedia-group/expedia-group-flight-links-api/) — The Flight Links API from Expedia Group, for flight links.
+- [Expedia Group Flight Listings API](https://apis.io/apis/expedia-group/expedia-group-flight-listings-api/) — The Flight Listings API from Expedia Group, for flight listings.
 
 ### Published properties
 
@@ -99,6 +104,43 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Expedia Group Agentic Access](https://apis.io/agentic-access/expedia-group/expedia-group-agentic-access/)
+
+#### JSON Schema (40)
+
+The data models the API reads and writes.
+
+- [Chain](https://apis.io/schemas/expedia-group/expedia-group-chain/)
+- [ChangeRoomDetailsRequest](https://apis.io/schemas/expedia-group/expedia-group-change-room-details-request/)
+- [CommitChangeRoomRequestBody](https://apis.io/schemas/expedia-group/expedia-group-commit-change-room-request-body/)
+- [CompletePaymentSession](https://apis.io/schemas/expedia-group/expedia-group-complete-payment-session/)
+- [CreateItineraryRequest](https://apis.io/schemas/expedia-group/expedia-group-create-itinerary-request/)
+- [Deposit](https://apis.io/schemas/expedia-group/expedia-group-deposit/)
+- [GuestReviews](https://apis.io/schemas/expedia-group/expedia-group-guest-reviews/)
+- [Itinerary](https://apis.io/schemas/expedia-group/expedia-group-itinerary/)
+- [ItineraryCreation](https://apis.io/schemas/expedia-group/expedia-group-itinerary-creation/)
+- [Link](https://apis.io/schemas/expedia-group/expedia-group-link/)
+- [LoyaltyLastUpdateResponse](https://apis.io/schemas/expedia-group/expedia-group-loyalty-last-update-response/)
+- [LoyaltyResponse](https://apis.io/schemas/expedia-group/expedia-group-loyalty-response/)
+- [Notification](https://apis.io/schemas/expedia-group/expedia-group-notification/)
+- [OrderPurchaseScreenRequest](https://apis.io/schemas/expedia-group/expedia-group-order-purchase-screen-request/)
+- [OrderPurchaseScreenResponse](https://apis.io/schemas/expedia-group/expedia-group-order-purchase-screen-response/)
+- [OrderPurchaseUpdateRequest](https://apis.io/schemas/expedia-group/expedia-group-order-purchase-update-request/)
+- [OrderPurchaseUpdateResponse](https://apis.io/schemas/expedia-group/expedia-group-order-purchase-update-response/)
+- [PaymentOption](https://apis.io/schemas/expedia-group/expedia-group-payment-option/)
+- [PaymentSessions](https://apis.io/schemas/expedia-group/expedia-group-payment-sessions/)
+- [PaymentSessionsRequest](https://apis.io/schemas/expedia-group/expedia-group-payment-sessions-request/)
+- [PropertiesGeoJsonRequest](https://apis.io/schemas/expedia-group/expedia-group-properties-geo-json-request/)
+- [Property](https://apis.io/schemas/expedia-group/expedia-group-property/)
+- [PropertyAvailability](https://apis.io/schemas/expedia-group/expedia-group-property-availability/)
+- [PropertyCalendarAvailability](https://apis.io/schemas/expedia-group/expedia-group-property-calendar-availability/)
+- [PropertyContent](https://apis.io/schemas/expedia-group/expedia-group-property-content/)
+- …and 15 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Expedia Group Context](https://apis.io/jsonld/expedia-group/expedia-group-context/)
 
 #### Collections (15)
 
@@ -119,6 +161,32 @@ Postman and Open Collection request collections.
 - [Expedia Group EPS Deposit Bookings Room Type Amenities API](https://apis.io/collections/expedia-group/open-expedia-group-room-type-amenities-api/)
 - [Expedia Group EPS Deposit Bookings Room Type API](https://apis.io/collections/expedia-group/open-expedia-group-room-type-api/)
 - [Expedia Group EPS Deposit Bookings Shopping API](https://apis.io/collections/expedia-group/open-expedia-group-shopping-api/)
+
+#### Overlays (15)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Expedia Group Bookings Api Phrasing Overlay](https://apis.io/overlays/expedia-group/expedia-group-bookings-api-phrasing-overlay/)
+- [Expedia Group Content Api Phrasing Overlay](https://apis.io/overlays/expedia-group/expedia-group-content-api-phrasing-overlay/)
+- [Expedia Group Deposit Api Phrasing Overlay](https://apis.io/overlays/expedia-group/expedia-group-deposit-api-phrasing-overlay/)
+- [Expedia Group Geography Api Phrasing Overlay](https://apis.io/overlays/expedia-group/expedia-group-geography-api-phrasing-overlay/)
+- [Expedia Group Loyalty Api Phrasing Overlay](https://apis.io/overlays/expedia-group/expedia-group-loyalty-api-phrasing-overlay/)
+- [Expedia Group Manage Booking Api Phrasing Overlay](https://apis.io/overlays/expedia-group/expedia-group-manage-booking-api-phrasing-overlay/)
+- [Expedia Group Notifications Api Phrasing Overlay](https://apis.io/overlays/expedia-group/expedia-group-notifications-api-phrasing-overlay/)
+- [Expedia Group Orderpurchasescreen Api Phrasing Overlay](https://apis.io/overlays/expedia-group/expedia-group-orderpurchasescreen-api-phrasing-overlay/)
+- [Expedia Group Orderpurchaseupdate Api Phrasing Overlay](https://apis.io/overlays/expedia-group/expedia-group-orderpurchaseupdate-api-phrasing-overlay/)
+- [Expedia Group Property Api Phrasing Overlay](https://apis.io/overlays/expedia-group/expedia-group-property-api-phrasing-overlay/)
+- [Expedia Group Rate Plan Api Phrasing Overlay](https://apis.io/overlays/expedia-group/expedia-group-rate-plan-api-phrasing-overlay/)
+- [Expedia Group Rate Verification Thresholds Api Phrasing Overlay](https://apis.io/overlays/expedia-group/expedia-group-rate-verification-thresholds-api-phrasing-overlay/)
+- [Expedia Group Room Type Amenities Api Phrasing Overlay](https://apis.io/overlays/expedia-group/expedia-group-room-type-amenities-api-phrasing-overlay/)
+- [Expedia Group Room Type Api Phrasing Overlay](https://apis.io/overlays/expedia-group/expedia-group-room-type-api-phrasing-overlay/)
+- [Expedia Group Shopping Api Phrasing Overlay](https://apis.io/overlays/expedia-group/expedia-group-shopping-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Expedia Group API Rules](https://apis.io/rules/expedia-group/expedia-group-rules/)
 
 #### Security (2)
 
@@ -156,25 +224,29 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.expediagroup.com/)
+- [Documentation](https://developers.expediagroup.com/)
 - [Support](https://developers.expediagroup.com/docs/support)
+- [Changelog](https://developers.expediagroup.com/docs/changelog)
 - [Blog](https://medium.com/expedia-group-tech)
+- [Terms of service](https://www.expediagroup.com/en-us/terms-of-use)
+- [Privacy policy](https://partner.expediagroup.com/en-us/partner-support/privacy-statement)
 - [GitHub](https://github.com/expediagroup)
 - [Status](https://status.developers.expediagroup.com/)
 
 ## API Evangelist rating
 
-**Kin Score 33.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 34.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 69.6 |
-| Contract quality | 51.2 |
-| Contract governance | 0.0 |
-| Operational transparency | 23.7 |
+| Discoverability | 62.5 |
+| Contract quality | 56.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 23.8 |
 | Developer ergonomics | 45.2 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 30.4** — agent-ready
+**Agent readiness 30.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -197,8 +269,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/expedia-group/](https://apis.io/providers/expedia-group/).
 
