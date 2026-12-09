@@ -72,7 +72,7 @@ Expedia Group is an American travel technology company that owns and operates tr
 
 Everything profiled for Expedia Group is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/expedia-group/](https://apis.io/providers/expedia-group/)** — or go straight to one of the APIs or properties below.
 
-### APIs (20)
+### APIs (21)
 
 - [Expedia Group Bookings API](https://apis.io/apis/expedia-group/expedia-group-bookings-api/) — The primary itinerary method of the Booking API creates a reservation for the selected hotel, room, rate and occupancy.
 - [Expedia Group Content API](https://apis.io/apis/expedia-group/expedia-group-content-api/) — This section outlines the API calls available to you to access property content.
@@ -94,6 +94,7 @@ Everything profiled for Expedia Group is published on APIs.io rather than in thi
 - [Expedia Group Flight FlexSearch API](https://apis.io/apis/expedia-group/expedia-group-flight-flexsearch-api/) — The Flight FlexSearch API from Expedia Group, for flight flexsearch.
 - [Expedia Group Flight Links API](https://apis.io/apis/expedia-group/expedia-group-flight-links-api/) — The Flight Links API from Expedia Group, for flight links.
 - [Expedia Group Flight Listings API](https://apis.io/apis/expedia-group/expedia-group-flight-listings-api/) — The Flight Listings API from Expedia Group, for flight listings.
+- [Expedia Group Merchandising API](https://apis.io/apis/expedia-group/expedia-group-merchandising-api/) — Information about campaigns, promotions, and other merchandising opportunities
 
 ### Published properties
 
@@ -105,7 +106,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Expedia Group Agentic Access](https://apis.io/agentic-access/expedia-group/expedia-group-agentic-access/)
 
-#### JSON Schema (40)
+#### JSON Schema (46)
 
 The data models the API reads and writes.
 
@@ -115,6 +116,12 @@ The data models the API reads and writes.
 - [CompletePaymentSession](https://apis.io/schemas/expedia-group/expedia-group-complete-payment-session/)
 - [CreateItineraryRequest](https://apis.io/schemas/expedia-group/expedia-group-create-itinerary-request/)
 - [Deposit](https://apis.io/schemas/expedia-group/expedia-group-deposit/)
+- [FareCalendarResponse](https://apis.io/schemas/expedia-group/expedia-group-fare-calendar-response/)
+- [FlexSearchResponse](https://apis.io/schemas/expedia-group/expedia-group-flex-search-response/)
+- [FlightDetailsResponse](https://apis.io/schemas/expedia-group/expedia-group-flight-details-response/)
+- [FlightLinksRequest](https://apis.io/schemas/expedia-group/expedia-group-flight-links-request/)
+- [FlightLinksResponse](https://apis.io/schemas/expedia-group/expedia-group-flight-links-response/)
+- [FlightSearchResponse](https://apis.io/schemas/expedia-group/expedia-group-flight-search-response/)
 - [GuestReviews](https://apis.io/schemas/expedia-group/expedia-group-guest-reviews/)
 - [Itinerary](https://apis.io/schemas/expedia-group/expedia-group-itinerary/)
 - [ItineraryCreation](https://apis.io/schemas/expedia-group/expedia-group-itinerary-creation/)
@@ -128,13 +135,7 @@ The data models the API reads and writes.
 - [OrderPurchaseUpdateResponse](https://apis.io/schemas/expedia-group/expedia-group-order-purchase-update-response/)
 - [PaymentOption](https://apis.io/schemas/expedia-group/expedia-group-payment-option/)
 - [PaymentSessions](https://apis.io/schemas/expedia-group/expedia-group-payment-sessions/)
-- [PaymentSessionsRequest](https://apis.io/schemas/expedia-group/expedia-group-payment-sessions-request/)
-- [PropertiesGeoJsonRequest](https://apis.io/schemas/expedia-group/expedia-group-properties-geo-json-request/)
-- [Property](https://apis.io/schemas/expedia-group/expedia-group-property/)
-- [PropertyAvailability](https://apis.io/schemas/expedia-group/expedia-group-property-availability/)
-- [PropertyCalendarAvailability](https://apis.io/schemas/expedia-group/expedia-group-property-calendar-availability/)
-- [PropertyContent](https://apis.io/schemas/expedia-group/expedia-group-property-content/)
-- …and 15 more published on APIs.io
+- …and 21 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -225,6 +226,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.expediagroup.com/)
 - [Documentation](https://developers.expediagroup.com/)
+- [Getting started](https://developers.expediagroup.com/rapid/setup/changelog)
 - [Support](https://developers.expediagroup.com/docs/support)
 - [Changelog](https://developers.expediagroup.com/docs/changelog)
 - [Blog](https://medium.com/expedia-group-tech)
